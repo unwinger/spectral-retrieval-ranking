@@ -10,7 +10,7 @@ Select a title to read the abstract or a page count to open the PDF.
 
 | Paper | Title and abstract | Manuscript | Supplement |
 | :---: | :--- | ---: | ---: |
-| **A** | [Local spectral resemblance beyond global variance in satellite Earth observations](#a-local-spectral-resemblance-beyond-global-variance-in-satellite-earth-observations) | [25 pages](20261218/A_Spectral_resemblance/A_Manuscript.pdf) | [62 pages](20261218/A_Spectral_resemblance/A_Supplement.pdf) |
+| **A** | [Local spectral resemblance beyond global variance in satellite Earth observations](#a-local-spectral-resemblance-beyond-global-variance-in-satellite-earth-observations) · [Preprint DOI](https://doi.org/10.21203/rs.3.rs-12081195/v1) | [25 pages](20261218/A_Spectral_resemblance/A_Manuscript.pdf) | [62 pages](20261218/A_Spectral_resemblance/A_Supplement.pdf) |
 | **B** | [Aggregate scores can mask changes in nearest-neighbor retrieval](#b-aggregate-scores-can-mask-changes-in-nearest-neighbor-retrieval) | [17 pages](20261218/B_Retrieval/B_Manuscript.pdf) | [33 pages](20261218/B_Retrieval/B_Supplement.pdf) |
 | **C** | [What score distributions and covariance reveal about changes in a ranking](#c-what-score-distributions-and-covariance-reveal-about-changes-in-a-ranking) | [21 pages](20261218/C_Ranking_theory/C_Manuscript.pdf) | [1 page](20261218/C_Ranking_theory/C_Supplement.pdf) |
 | **D** | [Minimax recovery and variance estimation under partial linkage of two lists](#d-minimax-recovery-and-variance-estimation-under-partial-linkage-of-two-lists) | [41 pages](20261222/D_Partial_linkage/D_Manuscript.pdf) | [37 pages](20261222/D_Partial_linkage/D_Supplement.pdf) |
@@ -21,6 +21,8 @@ Select a title to read the abstract or a page count to open the PDF.
 ## Abstracts
 
 ### A. Local spectral resemblance beyond global variance in satellite Earth observations
+
+Research Square preprint (v1) · [DOI 10.21203/rs.3.rs-12081195/v1](https://doi.org/10.21203/rs.3.rs-12081195/v1)
 
 Two sites nearly 13,000 km apart had almost identical spectral shapes in six broad bands. How well do dominant patterns of spectral variation preserve these matches and predict their frequency? In four annual Landsat and Sentinel-2 samples spanning land and lakes worldwide, three principal axes explained 96% of spectral-shape variance. In paired observations, three-axis projection replaced about one-third of tight matches at equal selection rates.
 

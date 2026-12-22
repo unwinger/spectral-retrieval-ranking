@@ -4,6 +4,8 @@
 
 ## A. Local spectral resemblance beyond global variance in satellite Earth observations
 
+Research Square preprint (v1) · [DOI 10.21203/rs.3.rs-12081195/v1](https://doi.org/10.21203/rs.3.rs-12081195/v1)
+
 How well do the principal axes that explain most spectral variance preserve the closest matches between sites?
 
 [Abstract](../README.md#a-local-spectral-resemblance-beyond-global-variance-in-satellite-earth-observations) · [Manuscript PDF](A_Spectral_resemblance/A_Manuscript.pdf) · [Supplement PDF](A_Spectral_resemblance/A_Supplement.pdf)
